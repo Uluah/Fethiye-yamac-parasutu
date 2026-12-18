@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">↗</span><span>GÖKYÜZÜ <b>FETHİYE</b></span></a>
+    <nav class="main-nav" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a><a href="fethiye.html">Fethiye</a><a href="ucus-deneyimi.html">Uçuş Deneyimi</a><a class="nav-cta active-cta" href="kayit.html">Uçuşa Katıl</a>
+    </nav>
+  </header>
+  <main class="registration-page">
+    <section class="registration-intro">
+      <p class="eyebrow eyebrow-dark">GÖKYÜZÜNE İLK ADIM</p>
+      <h1>Uçuşunu<br><em>birlikte planlayalım.</em></h1>
+      <p>Uçuş talebini ilet.</p>
+    </section>
+    <section class="form-card">
+      <h2>Paraşüt başvurusu</h2>
+      <form id="registration-form">
+        <div class="form-row">
+          <label for="name">Adın ve soyadın <span>*</span><input id="name" name="name" type="text" autocomplete="name" placeholder="Örn. Deniz Yılmaz" required></label>
+          <label for="phone">Telefon numaran <span>*</span><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+90 5XX XXX XX XX" required></label>
+        </div>
+        <label for="email">E-posta adresin <span>*</span><input id="email" name="email" type="email" autocomplete="email" placeholder="ornek@gmail.com" required></label>
+        <div class="form-row">
+          <label for="date">Tercih ettiğin tarih<input id="date" name="date" type="date"></label>
+          <label for="people">Kişi sayısı<select id="people" name="people" required><option value="" selected disabled>Seçiniz</option><option value="1">1 kişi</option><option value="2">2 kişi</option><option value="3">3 kişi</option><option value="4+">4 veya daha fazla</option></select></label>
+        </div>
+        <label for="message">Not (isteğe bağlı)<textarea id="message" name="message" rows="3" placeholder="Not ekle"></textarea></label>
+        <label class="checkbox-label"><input type="checkbox" name="consent" required><span>İletişim bilgilerimin kullanılmasını kabul ediyorum. <b>*</b></span></label>
+        <button class="button button-dark submit-button" type="submit">Gönder <span>↗</span></button>
+        <p class="form-disclaimer">Demo form: bilgiler gönderilmez.</p>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><span class="brand brand-footer"><span class="brand-mark">↗</span><span>GÖKYÜZÜ <b>FETHİYE</b></span></span><span class="footer-copy">© 2025 Gökyüzü Fethiye</span></footer>
+  <script>
+    document.getElementById('registration-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      document.getElementById('form-status').textContent = 'Demo form: bilgiler gönderilmedi.';
+    });
+  </script>
+</body>
+</html>
